@@ -14,7 +14,7 @@
     </h2>
 
     <h2 style="color:#facc15; font-size:30px;">
-            
+       we have done the tomcat deployment     
     </h2>
 
     <h3 style="color:#e879f9; font-size:25px;">
