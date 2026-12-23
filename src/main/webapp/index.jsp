@@ -18,7 +18,7 @@
     </h2>
 
     <h3 style="color:#e879f9; font-size:25px;">
-        Build Status: SUCCESS 
+        Build Status: Failure
     
   
     </h3>
