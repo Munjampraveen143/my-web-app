@@ -1,35 +1,38 @@
+
+<!DOCTYPE html>
 <html>
 <head>
-    <title>Deployment Status</title>
+    <title>Welcome Praveen</title>
 </head>
 
-<body style="background-color:#0f172a; color:white; text-align:center; font-family:Arial;">
+<body style="background-color:#0f172a;
+             color:white;
+             text-align:center;
+             font-family:Arial;
+             padding-top:80px;">
 
-    <h1 style="color:#22c55e; font-size:45px;">
-        
+    <h1 style="color:#22c55e; font-size:50px;">
+        Welcome Praveen!
     </h1>
 
-    <h2 style="color:#38bdf8; font-size:30px;">
-      
+    <h2 style="color:#38bdf8; font-size:32px;">
+        Your Application is Live!
     </h2>
 
-    <h2 style="color:#facc15; font-size:30px;">
-      
+    <h2 style="color:#facc15; font-size:28px;">
+        Jenkins CI/CD Pipeline
     </h2>
 
     <h3 style="color:#e879f9; font-size:25px;">
-        Build Status: Failure
-    
-  
+        Build Status: SUCCESS
     </h3>
 
     <h3 style="color:#f87171; font-size:22px;">
-       
+        Deployment Status: COMPLETED
     </h3>
 
     <h3 style="color:#a3e635; font-size:22px;">
-      
-
+        Powered by Jenkins & Tomcat
     </h3>
 
 </body>
