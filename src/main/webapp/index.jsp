@@ -12,7 +12,7 @@
              padding-top:80px;">
 
     <h1 style="color:#22c55e; font-size:50px;">
-        Welcome Praveen!
+        Welcome Pranay!
     </h1>
 
     <h2 style="color:#38bdf8; font-size:32px;">
