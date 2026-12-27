@@ -1,51 +1,51 @@
 ```html
 <!DOCTYPE html>
-<html>
+<html lang="te">
 <head>
-    <title>Welcome Praveen</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>స్వాగతం ప్ర‌వీణ్</title>
 </head>
 
 <body style="
-    background: linear-gradient(135deg, #0f172a, #1e3a8a);
+    background: linear-gradient(135deg, #0f172a, #312e81, #1e3a8a);
     color: white;
     text-align: center;
     font-family: Arial, sans-serif;
-    padding-top: 80px;
+    padding: 60px 15px;
 ">
 
-    <h1 style="color: #22c55e; font-size: 55px;">
-        🎉 Welcome Praveen! 🎉
+    <h1 style="color: #22c55e; font-size: 48px;">
+        🎉 స్వాగతం ప్ర‌వీణ్! 🎉
     </h1>
 
-    <h2 style="color: #38bdf8; font-size: 32px;">
-        Your Application is Live!
+    <h2 style="color: #38bdf8;">
+        మీ అప్లికేషన్ విజయవంతంగా ప్రారంభమైంది!
     </h2>
 
-    <h2 style="color: #facc15; font-size: 28px;">
-        Jenkins CI/CD Pipeline
+    <h2 style="color: #facc15;">
+        Jenkins CI/CD ఆటోమేషన్
     </h2>
 
-    <h1 style="color: #22c55e; font-size: 35px;">
-        ✅ BUILD SUCCESSFUL
+    <h1 style="color: #22c55e; font-size: 36px;">
+        ✅ బిల్డ్ విజయవంతం!
     </h1>
 
-    <h2 style="color: #a3e635; font-size: 28px;">
-        🚀 DEPLOYMENT COMPLETED
+    <h2 style="color: #a3e635;">
+        🚀 డిప్లాయ్‌మెంట్ పూర్తయింది!
     </h2>
 
     <p style="font-size: 22px; color: #e2e8f0;">
-        Congratulations! Your application has been
-        successfully built and deployed.
+        అభినందనలు ప్ర‌వీణ్! మీ అప్లికేషన్ విజయవంతంగా
+        బిల్డ్ అయ్యి సర్వర్‌లో అమలు చేయబడింది.
     </p>
 
-    <h3 style="color: #e879f9; font-size: 24px;">
-        Powered by Jenkins, Maven, Nexus & Tomcat
+    <h3 style="color: #e879f9; font-size: 23px;">
+        Jenkins • Maven • Nexus • Tomcat
     </h3>
 
-    <p style="color: #94a3b8; font-size: 16px;">
-        Automate • Build • Deploy • Succeed
-    </p>
+    <h2 style="color: #facc15;">
+        మీ కృషికి ఇదే విజయ సంకేతం! 🏆
+    </h2>
 
-</body>
-</html>
-```
+    <p style="color: #94a3b8
