@@ -53,9 +53,9 @@ EOF
                 mvn -s nexus-settings.xml deploy:deploy-file \
                   -DgroupId=devops \
                   -DartifactId=cloud \
-                  -Dversion=4.5 \
+                  -Dversion=5.5 \
                   -Dpackaging=war \
-                  -Dfile=target/cloud-4.5.war \
+                  -Dfile=target/cloud-5.5.war \
                   -DrepositoryId=nexus-releases \
                   -Durl=http://18.61.229.136:8081/repository/maven-releases/ \
                   -DgeneratePom=true
@@ -74,7 +74,7 @@ stage('Deploy to Tomcat') {
             )
         ],
         contextPath: '/cloud',
-        war: 'target/cloud-4.5.war'
+        war: 'target/cloud-5.5.war'
     }
 }
     }
